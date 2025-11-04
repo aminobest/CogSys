@@ -1,0 +1,33 @@
+<idea-plugin require-restart="true">
+    <id>com.contextAdaptiveSystem</id>
+    <name>contextAdaptiveSystem</name>
+    <version>0.0.1</version>
+    <vendor email="a.abbadandaloussi@gmail.com" url="">amab</vendor>
+
+
+
+    <description><![CDATA[
+        <h3>Context adaptive system</h3>
+    ]]></description>
+
+    <change-notes><![CDATA[
+        <br>0.0.1b - First release</br>
+    ]]></change-notes>
+
+    <extensions defaultExtensionNs="com.intellij">
+
+        <postStartupActivity implementation="com.contextAdaptiveSystem.plugin.CogSysIDE"/>
+        <toolWindow id="Cognitive Helper" factoryClass="com.contextAdaptiveSystem.views.cogHelper.CognitiveHelperToolWindowFactory" anchor="right" doNotActivateOnStart="true"/>
+
+    </extensions>
+
+    <projectListeners>
+    </projectListeners>
+
+
+    <applicationListeners>
+
+    </applicationListeners>
+
+    <actions></actions>
+</idea-plugin>
